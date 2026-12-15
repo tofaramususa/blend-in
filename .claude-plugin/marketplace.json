@@ -1,0 +1,8 @@
+{
+  "name": "blend-in-skill",
+  "owner": { "name": "tofaramususa", "url": "https://github.com/tofaramususa" },
+  "metadata": { "description": "A Claude Code skill that makes new code match the codebase it lives in.", "version": "1.0.0" },
+  "plugins": [
+    { "name": "blend-in", "source": "./", "description": "Make new or changed code look like it was always part of the codebase: match its neighbours' naming, layout, logging, error handling, types, comments and tests, without making the code worse.", "version": "1.0.0", "category": "development" }
+  ]
+}

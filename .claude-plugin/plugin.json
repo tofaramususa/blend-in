@@ -1,0 +1,10 @@
+{
+  "name": "blend-in",
+  "version": "1.0.0",
+  "description": "Make new or changed code look like it was always part of the codebase: match its neighbours' naming, layout, logging, error handling, types, comments and tests, without making the code worse.",
+  "author": { "name": "tofaramususa", "url": "https://github.com/tofaramususa" },
+  "homepage": "https://github.com/tofaramususa/blend-in-skill",
+  "repository": "https://github.com/tofaramususa/blend-in-skill",
+  "license": "MIT",
+  "keywords": ["code-style", "conventions", "consistency", "refactoring", "skills"]
+}
