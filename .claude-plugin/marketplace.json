@@ -1,5 +1,5 @@
 {
-  "name": "blend-in-skill",
+  "name": "blend-in",
   "owner": { "name": "tofaramususa", "url": "https://github.com/tofaramususa" },
   "metadata": { "description": "A Claude Code skill that makes new code match the codebase it lives in.", "version": "1.0.0" },
   "plugins": [

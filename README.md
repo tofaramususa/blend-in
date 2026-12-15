@@ -23,24 +23,24 @@ AI-written code (and rushed human code) often works but reads as bolted on: a di
 In Claude Code:
 
 ```
-/plugin marketplace add tofaramususa/blend-in-skill
-/plugin install blend-in@blend-in-skill
+/plugin marketplace add tofaramususa/blend-in
+/plugin install blend-in@blend-in
 ```
 
 Or from your shell:
 
 ```sh
-claude plugin marketplace add tofaramususa/blend-in-skill
-claude plugin install blend-in@blend-in-skill
+claude plugin marketplace add tofaramususa/blend-in
+claude plugin install blend-in@blend-in
 ```
 
 ### Manually
 
 ```sh
-git clone https://github.com/tofaramususa/blend-in-skill
-cp -r blend-in-skill/skills/blend-in ~/.claude/skills/    # every project
+git clone https://github.com/tofaramususa/blend-in
+cp -r blend-in/skills/blend-in ~/.claude/skills/    # every project
 # or
-cp -r blend-in-skill/skills/blend-in .claude/skills/      # this project only
+cp -r blend-in/skills/blend-in .claude/skills/      # this project only
 ```
 
 ## Usage
