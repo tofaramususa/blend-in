@@ -56,6 +56,19 @@ You can also run it directly with `/blend-in` (or `/blend-in:blend-in` when it's
 
 It pairs well with a bug-focused review: `blend-in` handles style and structure, not correctness.
 
+## Example
+
+Run on a search-parser fix (trimmed):
+
+> **Aligned**
+> - Layout: moved the new `PAPER_PHRASE` regex constants up to the constants block, matching `SESSION_MAPPINGS` and `LEVEL_KEYWORDS`.
+> - Tests: renamed `describe('paper numbers')` to `describe('parseQuery: paper numbers')`, matching how every other test file names blocks after the function under test.
+>
+> **Deliberately left different**
+> - The new tests stay standalone instead of joining the table of test cases: the table can't check that a filter is absent ("no year"), so merging them would weaken the tests.
+>
+> **Checks:** query-parser tests: 23 pass.
+
 ## Layout
 
 ```
